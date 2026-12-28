@@ -100,8 +100,8 @@ h3.sub { font-family: var(--ui); font-size: .78rem; font-weight: 600; letter-spa
 .linha-tempo { list-style: none; padding: 0; margin: 0; }
 .linha-tempo li { display: flex; gap: 16px; margin-bottom: 8px; }
 .linha-tempo span { flex: 0 0 110px; color: var(--suave); font-family: var(--ui); font-size: .9rem; padding-top: 2px; }
-.contato { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
-.contato a { display: flex; align-items: center; gap: 12px; padding: 12px 14px; background: var(--card); border: 1px solid var(--borda); border-radius: 10px; color: var(--texto); }
+.contato { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(2, 1fr); grid-auto-rows: 1fr; gap: 12px; }
+.contato a { display: flex; height: 100%; box-sizing: border-box; align-items: center; gap: 12px; padding: 12px 14px; background: var(--card); border: 1px solid var(--borda); border-radius: 10px; color: var(--texto); }
 .contato a:hover { border-color: var(--destaque); color: var(--destaque); }
 .contato .ic { flex: none; width: 20px; height: 20px; color: var(--destaque); }
 .contato span { display: flex; flex-direction: column; min-width: 0; font-size: .95rem; overflow-wrap: anywhere; }
