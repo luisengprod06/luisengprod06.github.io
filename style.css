@@ -32,7 +32,7 @@ nav .lingua:hover { border-color: var(--destaque); }
 .hero { padding: 40px 0 28px; }
 h1 { font-size: clamp(1.9rem, 5vw, 2.6rem); line-height: 1.2; margin: 0 0 14px; }
 .lead { font-size: 1.15rem; color: #444; margin: 0; }
-.acoes { margin: 22px 0 0; }
+.acoes { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 20px; margin: 22px 0 0; }
 a.botao { display: inline-flex; align-items: center; gap: 8px; padding: 9px 18px; border: 0; border-radius: 8px; background: var(--destaque); color: #fff; font-family: var(--ui); font-size: .92rem; font-weight: 600; transition: background .2s; }
 a.botao:hover { background: var(--destaque-escuro); color: #fff; }
 .traducao { font-weight: 400; color: var(--suave); }
